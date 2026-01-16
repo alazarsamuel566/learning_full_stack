@@ -1,0 +1,80 @@
+/* Layout Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+/* Navbar Styling */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  
+  padding: 0.5rem 5%;
+  
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px); /* Glassmorphism */
+  position: fixed;
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-container {
+    
+    flex: 1;                 /* ⭐ take remaining space */
+    display: flex;
+    justify-content: center; 
+}
+
+
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0 auto;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #333;
+  padding: 0.5rem 1rem;
+  margin: 0 5px;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+.nav-item.active {
+  background-color: #007AFF; /* Modern Blue */
+  color: white;
+}
+
+/* Section Switching Logic */
+.content-section {
+  display: none; /* Hide all sections by default */
+  padding: 100px 5%; 
+   height: calc(100vh);
+   background-color: #007AFF;
+  
+}
+.content-section.active h1 {
+    
+    animation: fadeIn 0.5s ease-in;
+
+}
+
+.content-section.active {
+  display: block; /* Show only the active section */
+  
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px);   }
+  to { opacity: 1; transform: translateY(0);}
+}
+.logo-img {
+  width: 60px;            
+  height: 60px;           
+  border-radius: 50%;     
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.logo-img:hover {
+  transform: scale(1.1);
+}
+
