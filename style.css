@@ -3,6 +3,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
+    
 }
 
 .header { 
@@ -59,3 +60,69 @@ body {
     background-color: skyblue; /* 'more light blue' isn't a value; used skyblue */
 }
 
+/* body section - Hero Section */
+.content {
+    max-width: 1200px;
+    display: flex;
+    margin: 70px auto; 
+    /* This centers items vertically relative to EACH OTHER */
+    align-items: center; 
+}
+
+/* We remove flex: 1 from here to let .left_con have its specific width */
+.right_con {
+    flex: 1;
+}
+
+.left_con {
+    display: flex;
+    flex-direction: column; 
+    
+    /* 1. Fix: Start from top and go down */
+     
+    
+    /* 2. Fix: Ensure the 500px width is respected */
+    flex-basis: 500px;
+    flex-shrink: 0; 
+    
+    /* 3. Fix: Ensure padding doesn't push the width wider than 500px */
+    padding-left: 60px;
+    box-sizing: border-box; 
+    align-self: flex-start;
+    margin-top: 50px;
+    
+}
+
+.left_con h3 {
+    font-size: 35px;
+    color: black;
+    margin-bottom: 10px;
+    /* Reset default browser margins to ensure they stay at the top */
+    margin-top: 0; 
+}
+
+.left_con h1 {
+    font-size: 50px;
+    font-weight: bold; 
+    margin: 0;
+    padding-bottom: 20px;
+}
+
+.left_con h2 {
+    font-size: 18px;
+    color: gray;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+.image_container {
+    width: 60%;
+    margin: 0 auto;
+    padding-right: 30px;
+}
+
+.image_container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
